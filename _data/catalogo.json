@@ -120,7 +120,7 @@
       "prezzo_centesimi": 1900,
       "descrizione": "Dodici capolini di carciofo spinoso sardo freschi, per la cucina di casa.",
       "descrizione_completa": "Dodici capolini di carciofo spinoso sardo freschi, per la cucina di casa. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/fresco-box-12.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -443,7 +443,7 @@
       "prezzo_centesimi": 1000,
       "descrizione": "Crema di carciofi con bottarga, un abbinamento della cucina sarda.",
       "descrizione_completa": "Crema di carciofi con bottarga, un abbinamento della cucina sarda. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/crema-bottarga-90.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -557,7 +557,7 @@
       "prezzo_centesimi": 500,
       "descrizione": "Foglie di carciofo essiccate, da usare per preparare infusi.",
       "descrizione_completa": "Foglie di carciofo essiccate, da usare per preparare infusi. Prodotto alimentare: non è un medicinale e non sostituisce una dieta varia.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/foglie-essiccate-50.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -728,7 +728,7 @@
       "prezzo_centesimi": 700,
       "descrizione": "Capolini lasciati fiorire ed essiccati, per composizioni e decorazioni.",
       "descrizione_completa": "Capolini lasciati fiorire ed essiccati, per composizioni e decorazioni.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/capolino-secco-3.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -842,7 +842,7 @@
       "prezzo_centesimi": 5400,
       "descrizione": "Il regalo di Natale: conserve, amaro e guida, in confezione regalo.",
       "descrizione_completa": "Il regalo di Natale: conserve, amaro e guida, in confezione regalo. Il contenuto può variare in base alla disponibilità.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/box-natale.webp",
       "icona": "",
       "visibile": true,
       "tr": {
