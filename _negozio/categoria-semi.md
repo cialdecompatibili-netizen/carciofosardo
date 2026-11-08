@@ -1,8 +1,8 @@
 ---
 layout: negozio-categoria
-title: "Semi"
+title: "Semi, piante e orto"
 cid: semi
 permalink: /negozio/categoria/semi/
-description: "Semi - Carciofo Sardo"
+description: "Semi, piante e orto - Carciofo Sardo"
 ref: shop-cat-semi
 ---

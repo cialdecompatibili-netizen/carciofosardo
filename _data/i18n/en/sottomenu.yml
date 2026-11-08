@@ -1,14 +1,24 @@
 # English dropdown menus (empty = none). Each key must be IDENTICAL to a title in navigation.yml of this folder.
 
 Products:
-  - title: "Seeds"
-    url: /en/shop/category/seeds/
-  - title: "Dried and preserved"
-    url: /en/shop/category/dried/
   - title: "Fresh"
     url: /en/shop/category/fresh/
+  - title: "Preserves in oil"
+    url: /en/shop/category/preserves/
+  - title: "Creams, pâtés and sauces"
+    url: /en/shop/category/creams-sauces/
+  - title: "Dried and snacks"
+    url: /en/shop/category/dried-snacks/
+  - title: "Herbal teas and wellness"
+    url: /en/shop/category/herbal-teas/
+  - title: "Liqueurs and drinks"
+    url: /en/shop/category/liqueurs-drinks/
+  - title: "Seeds, plants and garden"
+    url: /en/shop/category/seeds-plants/
   - title: "Books and guides"
     url: /en/shop/category/books/
+  - title: "Gift boxes"
+    url: /en/shop/category/gift-boxes/
   - divider: true
   - title: "The whole shop"
     url: /en/shop/

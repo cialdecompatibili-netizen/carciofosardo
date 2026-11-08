@@ -33,14 +33,24 @@
 # =====================================================================================
 
 Prodotti:
-  - title: "Semi"
-    url: /negozio/categoria/semi/
-  - title: "Secchi e conservati"
-    url: /negozio/categoria/secchi/
   - title: "Freschi"
     url: /negozio/categoria/freschi/
+  - title: "Sott'olio e conserve"
+    url: /negozio/categoria/sottolio/
+  - title: "Creme, patè e condimenti"
+    url: /negozio/categoria/creme/
+  - title: "Essiccati e snack"
+    url: /negozio/categoria/essiccati/
+  - title: "Tisane e benessere"
+    url: /negozio/categoria/tisane/
+  - title: "Liquori e bevande"
+    url: /negozio/categoria/liquori/
+  - title: "Semi, piante e orto"
+    url: /negozio/categoria/semi/
   - title: "Libri e guide"
     url: /negozio/categoria/libri/
+  - title: "Box regalo"
+    url: /negozio/categoria/box/
   - divider: true
   - title: "Tutto il negozio"
     url: /negozio/
