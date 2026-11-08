@@ -92,5 +92,766 @@
       }
     }
   ],
-  "prodotti": []
+  "prodotti": [
+    {
+      "tipo": "fisico",
+      "id": "fresco-box-6",
+      "nome": "Capolini spinosi freschi - box da 6",
+      "categoria": "freschi",
+      "prezzo_centesimi": 1050,
+      "descrizione": "Capolini di carciofo spinoso sardo freschi, raccolti in stagione e spediti in box da 6.",
+      "descrizione_completa": "Capolini di carciofo spinoso sardo freschi, raccolti in stagione e spediti in box da 6. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Fresh spiny artichokes - box of 6",
+          "descrizione": "Fresh Sardinian spiny artichoke heads, picked in season and shipped in a box of 6.",
+          "descrizione_completa": "Fresh Sardinian spiny artichoke heads, picked in season and shipped in a box of 6. Seasonal product: availability depends on the harvest (roughly November to spring). Refrigerated shipping."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "fresco-box-12",
+      "nome": "Capolini spinosi freschi - box da 12",
+      "categoria": "freschi",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Dodici capolini di carciofo spinoso sardo freschi, per la cucina di casa.",
+      "descrizione_completa": "Dodici capolini di carciofo spinoso sardo freschi, per la cucina di casa. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Fresh spiny artichokes - box of 12",
+          "descrizione": "Twelve fresh Sardinian spiny artichoke heads for your home cooking.",
+          "descrizione_completa": "Twelve fresh Sardinian spiny artichoke heads for your home cooking. Seasonal product: availability depends on the harvest (roughly November to spring). Refrigerated shipping."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "fresco-cassetta-24",
+      "nome": "Capolini spinosi freschi - cassetta da 24",
+      "categoria": "freschi",
+      "prezzo_centesimi": 3600,
+      "descrizione": "La cassetta da 24 capolini, per famiglie, ristoranti e lavorazioni in casa.",
+      "descrizione_completa": "La cassetta da 24 capolini, per famiglie, ristoranti e lavorazioni in casa. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Fresh spiny artichokes - crate of 24",
+          "descrizione": "The crate of 24 heads, for families, restaurants and home preserving.",
+          "descrizione_completa": "The crate of 24 heads, for families, restaurants and home preserving. Seasonal product: availability depends on the harvest (roughly November to spring). Refrigerated shipping."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "fresco-gambo-lungo-6",
+      "nome": "Capolini spinosi con gambo lungo - box da 6",
+      "categoria": "freschi",
+      "prezzo_centesimi": 1250,
+      "descrizione": "Capolini con il gambo lungo, tenero e commestibile, da usare anch'esso in cucina.",
+      "descrizione_completa": "Capolini con il gambo lungo, tenero e commestibile, da usare anch'esso in cucina. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spiny artichokes with long stem - box of 6",
+          "descrizione": "Heads with the long, tender and edible stem, which can be cooked as well.",
+          "descrizione_completa": "Heads with the long, tender and edible stem, which can be cooked as well. Seasonal product: availability depends on the harvest (roughly November to spring). Refrigerated shipping."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "punta-10",
+      "nome": "Carciofi di punta (capu principale) - box da 10",
+      "categoria": "freschi",
+      "prezzo_centesimi": 1400,
+      "descrizione": "Il primo capolino prodotto dalla pianta, detto carciofo di punta o capu principale.",
+      "descrizione_completa": "Il primo capolino prodotto dalla pianta, detto carciofo di punta o capu principale. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "First-cut artichokes (capu principale) - box of 10",
+          "descrizione": "The first head the plant produces, known as the main head (capu principale).",
+          "descrizione_completa": "The first head the plant produces, known as the main head (capu principale). Seasonal product: availability depends on the harvest (roughly November to spring). Refrigerated shipping."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "puliti-400",
+      "nome": "Carciofi spinosi puliti, pronti da cucinare - 400 g",
+      "categoria": "freschi",
+      "prezzo_centesimi": 700,
+      "descrizione": "Carciofi già mondati e tagliati, in busta, pronti per la padella o per il forno.",
+      "descrizione_completa": "Carciofi già mondati e tagliati, in busta, pronti per la padella o per il forno. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Cleaned spiny artichokes, ready to cook - 400 g",
+          "descrizione": "Artichokes already trimmed and cut, in a bag, ready for the pan or the oven.",
+          "descrizione_completa": "Artichokes already trimmed and cut, in a bag, ready for the pan or the oven. Seasonal product: availability depends on the harvest (roughly November to spring). Refrigerated shipping."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "spicchi-olio-190",
+      "nome": "Spicchi di carciofo spinoso in olio EVO - 190 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 900,
+      "descrizione": "Spicchi di carciofo spinoso sardo conservati sott'olio, per antipasti, insalate e bruschette.",
+      "descrizione_completa": "Spicchi di carciofo spinoso sardo conservati sott'olio, per antipasti, insalate e bruschette. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spiny artichoke wedges in extra virgin olive oil - 190 g",
+          "descrizione": "Sardinian spiny artichoke wedges preserved in oil, for starters, salads and bruschetta.",
+          "descrizione_completa": "Sardinian spiny artichoke wedges preserved in oil, for starters, salads and bruschetta. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "cuori-olio-280",
+      "nome": "Cuori di carciofo in olio EVO - 280 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 1200,
+      "descrizione": "I cuori, la parte più tenera del carciofo, conservati in olio extravergine.",
+      "descrizione_completa": "I cuori, la parte più tenera del carciofo, conservati in olio extravergine. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke hearts in extra virgin olive oil - 280 g",
+          "descrizione": "The hearts, the most tender part of the artichoke, preserved in extra virgin olive oil.",
+          "descrizione_completa": "The hearts, the most tender part of the artichoke, preserved in extra virgin olive oil. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "interi-olio-280",
+      "nome": "Carciofini interi in olio - 280 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 1000,
+      "descrizione": "Carciofini interi sott'olio, da servire come antipasto o contorno.",
+      "descrizione_completa": "Carciofini interi sott'olio, da servire come antipasto o contorno. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Whole baby artichokes in oil - 280 g",
+          "descrizione": "Whole baby artichokes in oil, to serve as a starter or side dish.",
+          "descrizione_completa": "Whole baby artichokes in oil, to serve as a starter or side dish. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "spicchi-aglio-menta-190",
+      "nome": "Spicchi con aglio, menta e peperoncino - 190 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 900,
+      "descrizione": "Spicchi di carciofo con aglio, menta e peperoncino, per chi ama il gusto deciso.",
+      "descrizione_completa": "Spicchi di carciofo con aglio, menta e peperoncino, per chi ama il gusto deciso. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Wedges with garlic, mint and chilli - 190 g",
+          "descrizione": "Artichoke wedges with garlic, mint and chilli, for those who like a bold taste.",
+          "descrizione_completa": "Artichoke wedges with garlic, mint and chilli, for those who like a bold taste. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "al-naturale-280",
+      "nome": "Carciofi al naturale (acqua e aceto) - 280 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 650,
+      "descrizione": "Carciofi conservati in acqua e aceto, da condire e cucinare come preferisci.",
+      "descrizione_completa": "Carciofi conservati in acqua e aceto, da condire e cucinare come preferisci. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Natural artichokes (water and vinegar) - 280 g",
+          "descrizione": "Artichokes preserved in water and vinegar, to season and cook as you prefer.",
+          "descrizione_completa": "Artichokes preserved in water and vinegar, to season and cook as you prefer. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "grigliati-190",
+      "nome": "Carciofi grigliati in olio - 190 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 1000,
+      "descrizione": "Spicchi grigliati e conservati in olio, pronti da portare in tavola.",
+      "descrizione_completa": "Spicchi grigliati e conservati in olio, pronti da portare in tavola. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Grilled artichokes in oil - 190 g",
+          "descrizione": "Grilled wedges preserved in oil, ready to bring to the table.",
+          "descrizione_completa": "Grilled wedges preserved in oil, ready to bring to the table. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "mignon-70",
+      "nome": "Carciofini mignon extra - 70 g",
+      "categoria": "sottolio",
+      "prezzo_centesimi": 1400,
+      "descrizione": "Piccoli carciofini selezionati, in vasetto da degustazione.",
+      "descrizione_completa": "Piccoli carciofini selezionati, in vasetto da degustazione. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Extra mignon baby artichokes - 70 g",
+          "descrizione": "Small selected baby artichokes in a tasting jar.",
+          "descrizione_completa": "Small selected baby artichokes in a tasting jar. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "crema-190",
+      "nome": "Crema di carciofi - 190 g",
+      "categoria": "creme",
+      "prezzo_centesimi": 850,
+      "descrizione": "Crema di carciofo da spalmare su crostini e bruschette o da usare per condire la pasta.",
+      "descrizione_completa": "Crema di carciofo da spalmare su crostini e bruschette o da usare per condire la pasta. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke cream - 190 g",
+          "descrizione": "Artichoke cream to spread on toast and bruschetta or to dress pasta.",
+          "descrizione_completa": "Artichoke cream to spread on toast and bruschetta or to dress pasta. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "pate-peperoncino-140",
+      "nome": "Patè di carciofi con peperoncino - 140 g",
+      "categoria": "creme",
+      "prezzo_centesimi": 750,
+      "descrizione": "Patè di carciofo con un tocco di peperoncino.",
+      "descrizione_completa": "Patè di carciofo con un tocco di peperoncino. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke pâté with chilli - 140 g",
+          "descrizione": "Artichoke pâté with a touch of chilli.",
+          "descrizione_completa": "Artichoke pâté with a touch of chilli. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "pesto-mandorle-130",
+      "nome": "Pesto di carciofi e mandorle - 130 g",
+      "categoria": "creme",
+      "prezzo_centesimi": 800,
+      "descrizione": "Pesto di carciofi e mandorle per primi piatti e crostini.",
+      "descrizione_completa": "Pesto di carciofi e mandorle per primi piatti e crostini. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke and almond pesto - 130 g",
+          "descrizione": "Artichoke and almond pesto for pasta dishes and toast.",
+          "descrizione_completa": "Artichoke and almond pesto for pasta dishes and toast. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "carciofata-280",
+      "nome": "Carciofata (carciofi stufati) - 280 g",
+      "categoria": "creme",
+      "prezzo_centesimi": 900,
+      "descrizione": "Carciofi stufati, un contorno o un condimento già pronto.",
+      "descrizione_completa": "Carciofi stufati, un contorno o un condimento già pronto. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Carciofata (stewed artichokes) - 280 g",
+          "descrizione": "Stewed artichokes, a ready-made side dish or sauce.",
+          "descrizione_completa": "Stewed artichokes, a ready-made side dish or sauce. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sugo-300",
+      "nome": "Sugo pronto con carciofi - 300 g",
+      "categoria": "creme",
+      "prezzo_centesimi": 650,
+      "descrizione": "Sugo con carciofi per condire la pasta in pochi minuti.",
+      "descrizione_completa": "Sugo con carciofi per condire la pasta in pochi minuti. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Ready sauce with artichokes - 300 g",
+          "descrizione": "Sauce with artichokes to dress pasta in a few minutes.",
+          "descrizione_completa": "Sauce with artichokes to dress pasta in a few minutes. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "crema-bottarga-90",
+      "nome": "Crema di carciofi con bottarga - 90 g",
+      "categoria": "creme",
+      "prezzo_centesimi": 1000,
+      "descrizione": "Crema di carciofi con bottarga, un abbinamento della cucina sarda.",
+      "descrizione_completa": "Crema di carciofi con bottarga, un abbinamento della cucina sarda. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke cream with bottarga - 90 g",
+          "descrizione": "Artichoke cream with bottarga, a pairing from Sardinian cuisine.",
+          "descrizione_completa": "Artichoke cream with bottarga, a pairing from Sardinian cuisine. Once opened, keep refrigerated and consume soon."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "chips-40",
+      "nome": "Chips di carciofo - 40 g",
+      "categoria": "essiccati",
+      "prezzo_centesimi": 450,
+      "descrizione": "Fettine di carciofo croccanti, da sgranocchiare come snack.",
+      "descrizione_completa": "Fettine di carciofo croccanti, da sgranocchiare come snack. Conservare in luogo fresco e asciutto.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke chips - 40 g",
+          "descrizione": "Crunchy artichoke slices to nibble as a snack.",
+          "descrizione_completa": "Crunchy artichoke slices to nibble as a snack. Store in a cool, dry place."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "fette-essiccate-50",
+      "nome": "Carciofi essiccati a fette - 50 g",
+      "categoria": "essiccati",
+      "prezzo_centesimi": 700,
+      "descrizione": "Fette di carciofo essiccate, da ammollare e usare in cucina tutto l'anno.",
+      "descrizione_completa": "Fette di carciofo essiccate, da ammollare e usare in cucina tutto l'anno. Conservare in luogo fresco e asciutto.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Dried artichoke slices - 50 g",
+          "descrizione": "Dried artichoke slices, to soak and use in the kitchen all year round.",
+          "descrizione_completa": "Dried artichoke slices, to soak and use in the kitchen all year round. Store in a cool, dry place."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "polvere-50",
+      "nome": "Polvere di carciofo - 50 g",
+      "categoria": "essiccati",
+      "prezzo_centesimi": 600,
+      "descrizione": "Carciofo essiccato e macinato, per insaporire risotti, pasta e zuppe.",
+      "descrizione_completa": "Carciofo essiccato e macinato, per insaporire risotti, pasta e zuppe. Conservare in luogo fresco e asciutto.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke powder - 50 g",
+          "descrizione": "Dried and ground artichoke, to flavour risottos, pasta and soups.",
+          "descrizione_completa": "Dried and ground artichoke, to flavour risottos, pasta and soups. Store in a cool, dry place."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "pasta-500",
+      "nome": "Pasta al carciofo - 500 g",
+      "categoria": "essiccati",
+      "prezzo_centesimi": 490,
+      "descrizione": "Pasta secca con carciofo, da condire con un semplice olio o con le nostre creme.",
+      "descrizione_completa": "Pasta secca con carciofo, da condire con un semplice olio o con le nostre creme. Conservare in luogo fresco e asciutto.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke pasta - 500 g",
+          "descrizione": "Dried pasta with artichoke, to dress with simple oil or with our creams.",
+          "descrizione_completa": "Dried pasta with artichoke, to dress with simple oil or with our creams. Store in a cool, dry place."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "tisana-20",
+      "nome": "Tisana di foglie di carciofo - 20 filtri",
+      "categoria": "tisane",
+      "prezzo_centesimi": 600,
+      "descrizione": "Infuso di foglie di carciofo, dal gusto amarognolo, secondo l'uso tradizionale.",
+      "descrizione_completa": "Infuso di foglie di carciofo, dal gusto amarognolo, secondo l'uso tradizionale. Prodotto alimentare: non è un medicinale e non sostituisce una dieta varia.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke leaf herbal tea - 20 bags",
+          "descrizione": "Artichoke leaf infusion with a bitter taste, in the traditional way.",
+          "descrizione_completa": "Artichoke leaf infusion with a bitter taste, in the traditional way. Food product: not a medicine and not a substitute for a varied diet."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "foglie-essiccate-50",
+      "nome": "Foglie di carciofo essiccate - 50 g",
+      "categoria": "tisane",
+      "prezzo_centesimi": 500,
+      "descrizione": "Foglie di carciofo essiccate, da usare per preparare infusi.",
+      "descrizione_completa": "Foglie di carciofo essiccate, da usare per preparare infusi. Prodotto alimentare: non è un medicinale e non sostituisce una dieta varia.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Dried artichoke leaves - 50 g",
+          "descrizione": "Dried artichoke leaves, to use for making infusions.",
+          "descrizione_completa": "Dried artichoke leaves, to use for making infusions. Food product: not a medicine and not a substitute for a varied diet."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "estratto-50ml",
+      "nome": "Estratto di foglie di carciofo - 50 ml",
+      "categoria": "tisane",
+      "prezzo_centesimi": 1050,
+      "descrizione": "Estratto idroalcolico di foglie di carciofo, in flaconcino con contagocce.",
+      "descrizione_completa": "Estratto idroalcolico di foglie di carciofo, in flaconcino con contagocce. Prodotto alimentare: non è un medicinale e non sostituisce una dieta varia.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke leaf extract - 50 ml",
+          "descrizione": "Hydroalcoholic artichoke leaf extract, in a dropper bottle.",
+          "descrizione_completa": "Hydroalcoholic artichoke leaf extract, in a dropper bottle. Food product: not a medicine and not a substitute for a varied diet."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "amaro-50cl",
+      "nome": "Amaro di carciofo spinoso - 50 cl",
+      "categoria": "liquori",
+      "prezzo_centesimi": 1900,
+      "descrizione": "Amaro a base di carciofo, da servire a fine pasto.",
+      "descrizione_completa": "Amaro a base di carciofo, da servire a fine pasto. Vendita riservata ai maggiorenni. Bere responsabilmente.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spiny artichoke amaro - 50 cl",
+          "descrizione": "Artichoke-based amaro, to serve after a meal.",
+          "descrizione_completa": "Artichoke-based amaro, to serve after a meal. Sold to adults only. Please drink responsibly."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "liquore-50cl",
+      "nome": "Liquore di carciofo - 50 cl",
+      "categoria": "liquori",
+      "prezzo_centesimi": 1750,
+      "descrizione": "Liquore di carciofo, da gustare freddo o come digestivo.",
+      "descrizione_completa": "Liquore di carciofo, da gustare freddo o come digestivo. Vendita riservata ai maggiorenni. Bere responsabilmente.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke liqueur - 50 cl",
+          "descrizione": "Artichoke liqueur, to enjoy chilled or as a digestif.",
+          "descrizione_completa": "Artichoke liqueur, to enjoy chilled or as a digestif. Sold to adults only. Please drink responsibly."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "sciroppo-25cl",
+      "nome": "Sciroppo di carciofo per cocktail - 25 cl",
+      "categoria": "liquori",
+      "prezzo_centesimi": 950,
+      "descrizione": "Sciroppo di carciofo per cocktail e bevande.",
+      "descrizione_completa": "Sciroppo di carciofo per cocktail e bevande. Vendita riservata ai maggiorenni. Bere responsabilmente.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Artichoke syrup for cocktails - 25 cl",
+          "descrizione": "Artichoke syrup for cocktails and drinks.",
+          "descrizione_completa": "Artichoke syrup for cocktails and drinks. Sold to adults only. Please drink responsibly."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "semi-bustina",
+      "nome": "Semi di carciofo spinoso - bustina da 20 semi",
+      "categoria": "semi",
+      "prezzo_centesimi": 390,
+      "descrizione": "Bustina di semi per provare a coltivare il carciofo spinoso in orto o in vaso. Semina indicativamente da febbraio a maggio.",
+      "descrizione_completa": "Bustina di semi per provare a coltivare il carciofo spinoso in orto o in vaso. Semina indicativamente da febbraio a maggio. I semi non danno piante identiche alla pianta madre: per ottenere piante uguali si usano i carducci.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spiny artichoke seeds - packet of 20 seeds",
+          "descrizione": "Packet of seeds to try growing the spiny artichoke in the garden or in a pot. Sowing roughly from February to May.",
+          "descrizione_completa": "Packet of seeds to try growing the spiny artichoke in the garden or in a pot. Sowing roughly from February to May. Seeds do not give plants identical to the mother plant: to get identical plants, offshoots are used."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "carducci-5",
+      "nome": "Carducci e ovoli di carciofo spinoso - 5 pezzi",
+      "categoria": "semi",
+      "prezzo_centesimi": 1400,
+      "descrizione": "Getti della pianta madre per impiantare una carciofaia: il metodo tradizionale di moltiplicazione.",
+      "descrizione_completa": "Getti della pianta madre per impiantare una carciofaia: il metodo tradizionale di moltiplicazione. Disponibili in autunno, in base alla stagione.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spiny artichoke offshoots - 5 pieces",
+          "descrizione": "Offshoots of the mother plant to set up an artichoke patch: the traditional way of propagation.",
+          "descrizione_completa": "Offshoots of the mother plant to set up an artichoke patch: the traditional way of propagation. Available in autumn, depending on the season."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "piantina-vaso",
+      "nome": "Piantina di carciofo spinoso in vaso",
+      "categoria": "semi",
+      "prezzo_centesimi": 500,
+      "descrizione": "Piantina giovane in vaso, pronta da mettere a dimora in pieno sole.",
+      "descrizione_completa": "Piantina giovane in vaso, pronta da mettere a dimora in pieno sole.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Spiny artichoke plant in a pot",
+          "descrizione": "Young potted plant, ready to plant out in full sun.",
+          "descrizione_completa": "Young potted plant, ready to plant out in full sun."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "kit-coltiva",
+      "nome": "Kit Coltiva il tuo carciofo",
+      "categoria": "semi",
+      "prezzo_centesimi": 2100,
+      "descrizione": "Semi, vaso, terriccio e guida per iniziare a coltivare il carciofo.",
+      "descrizione_completa": "Semi, vaso, terriccio e guida per iniziare a coltivare il carciofo.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Grow your own artichoke kit",
+          "descrizione": "Seeds, pot, soil and a guide to start growing the artichoke.",
+          "descrizione_completa": "Seeds, pot, soil and a guide to start growing the artichoke."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "capolino-secco-3",
+      "nome": "Capolini secchi decorativi - 3 pezzi",
+      "categoria": "semi",
+      "prezzo_centesimi": 700,
+      "descrizione": "Capolini lasciati fiorire ed essiccati, per composizioni e decorazioni.",
+      "descrizione_completa": "Capolini lasciati fiorire ed essiccati, per composizioni e decorazioni.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Dried decorative artichoke heads - 3 pieces",
+          "descrizione": "Heads left to flower and dried, for arrangements and decorations.",
+          "descrizione_completa": "Heads left to flower and dried, for arrangements and decorations."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "guida-coltivazione",
+      "nome": "Guida alla coltivazione del carciofo spinoso",
+      "categoria": "libri",
+      "prezzo_centesimi": 850,
+      "descrizione": "Calendario mese per mese: preparazione del terreno, impianto, cura e raccolta.",
+      "descrizione_completa": "Calendario mese per mese: preparazione del terreno, impianto, cura e raccolta. Prodotto digitale: nessuna spedizione, il file arriva dopo l'ordine.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Guide to growing the spiny artichoke",
+          "descrizione": "Month-by-month calendar: soil preparation, planting, care and harvest.",
+          "descrizione_completa": "Month-by-month calendar: soil preparation, planting, care and harvest. Digital product: no shipping, the file is delivered after the order."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "ricettario",
+      "nome": "Ricettario: 30 ricette con il carciofo spinoso",
+      "categoria": "libri",
+      "prezzo_centesimi": 650,
+      "descrizione": "Trenta ricette per cucinare il carciofo spinoso, dal crudo alla brace.",
+      "descrizione_completa": "Trenta ricette per cucinare il carciofo spinoso, dal crudo alla brace. Prodotto digitale: nessuna spedizione, il file arriva dopo l'ordine.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Recipe book: 30 spiny artichoke recipes",
+          "descrizione": "Thirty recipes to cook the spiny artichoke, from raw to grilled.",
+          "descrizione_completa": "Thirty recipes to cook the spiny artichoke, from raw to grilled. Digital product: no shipping, the file is delivered after the order."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "guida-conservare",
+      "nome": "Guida: pulire e conservare i carciofi",
+      "categoria": "libri",
+      "prezzo_centesimi": 490,
+      "descrizione": "Come pulire i carciofi con le spine e come conservarli in modo sicuro.",
+      "descrizione_completa": "Come pulire i carciofi con le spine e come conservarli in modo sicuro. Prodotto digitale: nessuna spedizione, il file arriva dopo l'ordine.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Guide: cleaning and preserving artichokes",
+          "descrizione": "How to clean thorny artichokes and how to preserve them safely.",
+          "descrizione_completa": "How to clean thorny artichokes and how to preserve them safely. Digital product: no shipping, the file is delivered after the order."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "box-assaggio",
+      "nome": "Box assaggio",
+      "categoria": "box",
+      "prezzo_centesimi": 2400,
+      "descrizione": "Una selezione di sott'olio, crema e chips per assaggiare il carciofo spinoso in tre modi.",
+      "descrizione_completa": "Una selezione di sott'olio, crema e chips per assaggiare il carciofo spinoso in tre modi. Il contenuto può variare in base alla disponibilità.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Tasting box",
+          "descrizione": "A selection of preserved wedges, cream and chips to taste the spiny artichoke in three ways.",
+          "descrizione_completa": "A selection of preserved wedges, cream and chips to taste the spiny artichoke in three ways. Contents may vary depending on availability."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "box-cucina",
+      "nome": "Box cucina",
+      "categoria": "box",
+      "prezzo_centesimi": 3500,
+      "descrizione": "Spicchi, crema, pasta e olio extravergine per cucinare con il carciofo.",
+      "descrizione_completa": "Spicchi, crema, pasta e olio extravergine per cucinare con il carciofo. Il contenuto può variare in base alla disponibilità.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Kitchen box",
+          "descrizione": "Wedges, cream, pasta and extra virgin olive oil to cook with the artichoke.",
+          "descrizione_completa": "Wedges, cream, pasta and extra virgin olive oil to cook with the artichoke. Contents may vary depending on availability."
+        }
+      }
+    },
+    {
+      "tipo": "fisico",
+      "id": "box-natale",
+      "nome": "Box Natale",
+      "categoria": "box",
+      "prezzo_centesimi": 5400,
+      "descrizione": "Il regalo di Natale: conserve, amaro e guida, in confezione regalo.",
+      "descrizione_completa": "Il regalo di Natale: conserve, amaro e guida, in confezione regalo. Il contenuto può variare in base alla disponibilità.",
+      "immagine": "",
+      "icona": "",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Christmas box",
+          "descrizione": "The Christmas gift: preserves, amaro and a guide, in a gift package.",
+          "descrizione_completa": "The Christmas gift: preserves, amaro and a guide, in a gift package. Contents may vary depending on availability."
+        }
+      }
+    }
+  ]
 }
