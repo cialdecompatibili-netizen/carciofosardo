@@ -101,7 +101,7 @@
       "prezzo_centesimi": 1050,
       "descrizione": "Capolini di carciofo spinoso sardo freschi, raccolti in stagione e spediti in box da 6.",
       "descrizione_completa": "Capolini di carciofo spinoso sardo freschi, raccolti in stagione e spediti in box da 6. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/fresco-box-6.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -139,7 +139,7 @@
       "prezzo_centesimi": 3600,
       "descrizione": "La cassetta da 24 capolini, per famiglie, ristoranti e lavorazioni in casa.",
       "descrizione_completa": "La cassetta da 24 capolini, per famiglie, ristoranti e lavorazioni in casa. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/fresco-cassetta-24.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -177,7 +177,7 @@
       "prezzo_centesimi": 1400,
       "descrizione": "Il primo capolino prodotto dalla pianta, detto carciofo di punta o capu principale.",
       "descrizione_completa": "Il primo capolino prodotto dalla pianta, detto carciofo di punta o capu principale. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/punta-10.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -196,7 +196,7 @@
       "prezzo_centesimi": 700,
       "descrizione": "Carciofi già mondati e tagliati, in busta, pronti per la padella o per il forno.",
       "descrizione_completa": "Carciofi già mondati e tagliati, in busta, pronti per la padella o per il forno. Prodotto stagionale: la disponibilità dipende dal raccolto (indicativamente da novembre alla primavera). Spedizione refrigerata.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/puliti-400.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -215,7 +215,7 @@
       "prezzo_centesimi": 900,
       "descrizione": "Spicchi di carciofo spinoso sardo conservati sott'olio, per antipasti, insalate e bruschette.",
       "descrizione_completa": "Spicchi di carciofo spinoso sardo conservati sott'olio, per antipasti, insalate e bruschette. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/spicchi-olio-190.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -234,7 +234,7 @@
       "prezzo_centesimi": 1200,
       "descrizione": "I cuori, la parte più tenera del carciofo, conservati in olio extravergine.",
       "descrizione_completa": "I cuori, la parte più tenera del carciofo, conservati in olio extravergine. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/cuori-olio-280.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -253,7 +253,7 @@
       "prezzo_centesimi": 1000,
       "descrizione": "Carciofini interi sott'olio, da servire come antipasto o contorno.",
       "descrizione_completa": "Carciofini interi sott'olio, da servire come antipasto o contorno. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/interi-olio-280.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -291,7 +291,7 @@
       "prezzo_centesimi": 650,
       "descrizione": "Carciofi conservati in acqua e aceto, da condire e cucinare come preferisci.",
       "descrizione_completa": "Carciofi conservati in acqua e aceto, da condire e cucinare come preferisci. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/al-naturale-280.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -310,7 +310,7 @@
       "prezzo_centesimi": 1000,
       "descrizione": "Spicchi grigliati e conservati in olio, pronti da portare in tavola.",
       "descrizione_completa": "Spicchi grigliati e conservati in olio, pronti da portare in tavola. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/grigliati-190.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -348,7 +348,7 @@
       "prezzo_centesimi": 850,
       "descrizione": "Crema di carciofo da spalmare su crostini e bruschette o da usare per condire la pasta.",
       "descrizione_completa": "Crema di carciofo da spalmare su crostini e bruschette o da usare per condire la pasta. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/crema-190.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -367,7 +367,7 @@
       "prezzo_centesimi": 750,
       "descrizione": "Patè di carciofo con un tocco di peperoncino.",
       "descrizione_completa": "Patè di carciofo con un tocco di peperoncino. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/pate-peperoncino-140.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -386,7 +386,7 @@
       "prezzo_centesimi": 800,
       "descrizione": "Pesto di carciofi e mandorle per primi piatti e crostini.",
       "descrizione_completa": "Pesto di carciofi e mandorle per primi piatti e crostini. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/pesto-mandorle-130.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -405,7 +405,7 @@
       "prezzo_centesimi": 900,
       "descrizione": "Carciofi stufati, un contorno o un condimento già pronto.",
       "descrizione_completa": "Carciofi stufati, un contorno o un condimento già pronto. Dopo l'apertura conservare in frigorifero e consumare in tempi brevi.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/carciofata-280.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -462,7 +462,7 @@
       "prezzo_centesimi": 450,
       "descrizione": "Fettine di carciofo croccanti, da sgranocchiare come snack.",
       "descrizione_completa": "Fettine di carciofo croccanti, da sgranocchiare come snack. Conservare in luogo fresco e asciutto.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/chips-40.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -481,7 +481,7 @@
       "prezzo_centesimi": 700,
       "descrizione": "Fette di carciofo essiccate, da ammollare e usare in cucina tutto l'anno.",
       "descrizione_completa": "Fette di carciofo essiccate, da ammollare e usare in cucina tutto l'anno. Conservare in luogo fresco e asciutto.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/fette-essiccate-50.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -538,7 +538,7 @@
       "prezzo_centesimi": 600,
       "descrizione": "Infuso di foglie di carciofo, dal gusto amarognolo, secondo l'uso tradizionale.",
       "descrizione_completa": "Infuso di foglie di carciofo, dal gusto amarognolo, secondo l'uso tradizionale. Prodotto alimentare: non è un medicinale e non sostituisce una dieta varia.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/tisana-20.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -576,7 +576,7 @@
       "prezzo_centesimi": 1050,
       "descrizione": "Estratto idroalcolico di foglie di carciofo, in flaconcino con contagocce.",
       "descrizione_completa": "Estratto idroalcolico di foglie di carciofo, in flaconcino con contagocce. Prodotto alimentare: non è un medicinale e non sostituisce una dieta varia.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/estratto-50ml.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -595,7 +595,7 @@
       "prezzo_centesimi": 1900,
       "descrizione": "Amaro a base di carciofo, da servire a fine pasto.",
       "descrizione_completa": "Amaro a base di carciofo, da servire a fine pasto. Vendita riservata ai maggiorenni. Bere responsabilmente.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/amaro-50cl.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -614,7 +614,7 @@
       "prezzo_centesimi": 1750,
       "descrizione": "Liquore di carciofo, da gustare freddo o come digestivo.",
       "descrizione_completa": "Liquore di carciofo, da gustare freddo o come digestivo. Vendita riservata ai maggiorenni. Bere responsabilmente.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/liquore-50cl.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -652,7 +652,7 @@
       "prezzo_centesimi": 390,
       "descrizione": "Bustina di semi per provare a coltivare il carciofo spinoso in orto o in vaso. Semina indicativamente da febbraio a maggio.",
       "descrizione_completa": "Bustina di semi per provare a coltivare il carciofo spinoso in orto o in vaso. Semina indicativamente da febbraio a maggio. I semi non danno piante identiche alla pianta madre: per ottenere piante uguali si usano i carducci.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/semi-bustina.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -671,7 +671,7 @@
       "prezzo_centesimi": 1400,
       "descrizione": "Getti della pianta madre per impiantare una carciofaia: il metodo tradizionale di moltiplicazione.",
       "descrizione_completa": "Getti della pianta madre per impiantare una carciofaia: il metodo tradizionale di moltiplicazione. Disponibili in autunno, in base alla stagione.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/carducci-5.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -709,7 +709,7 @@
       "prezzo_centesimi": 2100,
       "descrizione": "Semi, vaso, terriccio e guida per iniziare a coltivare il carciofo.",
       "descrizione_completa": "Semi, vaso, terriccio e guida per iniziare a coltivare il carciofo.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/kit-coltiva.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -804,7 +804,7 @@
       "prezzo_centesimi": 2400,
       "descrizione": "Una selezione di sott'olio, crema e chips per assaggiare il carciofo spinoso in tre modi.",
       "descrizione_completa": "Una selezione di sott'olio, crema e chips per assaggiare il carciofo spinoso in tre modi. Il contenuto può variare in base alla disponibilità.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/box-assaggio.webp",
       "icona": "",
       "visibile": true,
       "tr": {
@@ -823,7 +823,7 @@
       "prezzo_centesimi": 3500,
       "descrizione": "Spicchi, crema, pasta e olio extravergine per cucinare con il carciofo.",
       "descrizione_completa": "Spicchi, crema, pasta e olio extravergine per cucinare con il carciofo. Il contenuto può variare in base alla disponibilità.",
-      "immagine": "",
+      "immagine": "assets/images/prodotti/box-cucina.webp",
       "icona": "",
       "visibile": true,
       "tr": {
